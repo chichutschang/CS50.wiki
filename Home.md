@@ -1,1 +1,1 @@
-Welcome to the CS50 wiki!
+Welcome to Chi-Chu Tschang's CS50 psets!
